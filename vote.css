@@ -1,0 +1,25 @@
+.vote{
+    border: 5px solid rgb(4, 4, 4);
+    width: 500px;
+    height: 150px;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    backdrop-filter: blur(10px);
+    border-radius: 6%;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.5);
+
+    margin: auto;
+    
+    margin-top: 250px;
+    text-align: center;
+}
+
+.submit{
+    margin-top: 30px;
+    2
+    
+}
+button{
+    background: rgb(241, 148, 148);
+}
